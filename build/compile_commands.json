@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/agbem/Downloads/assignment09/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\scene.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\scene.dir\\main.cpp.obj -c C:\\Users\\agbem\\Downloads\\assignment09\\assignment09\\main.cpp",
+  "file": "C:/Users/agbem/Downloads/assignment09/assignment09/main.cpp",
+  "output": "CMakeFiles/scene.dir/main.cpp.obj"
+}
+]

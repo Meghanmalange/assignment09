@@ -1,0 +1,3 @@
+C:/Users/agbem/Downloads/assignment09/build/CMakeFiles/scene.dir
+C:/Users/agbem/Downloads/assignment09/build/CMakeFiles/edit_cache.dir
+C:/Users/agbem/Downloads/assignment09/build/CMakeFiles/rebuild_cache.dir
